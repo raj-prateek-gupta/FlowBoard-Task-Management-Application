@@ -427,7 +427,7 @@ npm run dev
 
 **Prateek Raj Gupta**
 
--   GitLab: [RajPrateekGupta](https://gitlab.com/RajPrateekGupta)
+-   Github: [RajPrateekGupta](https://github.com/raj-prateek-gupta)
 
 ------------------------------------------------------------------------
 
